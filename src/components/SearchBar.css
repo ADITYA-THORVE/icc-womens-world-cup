@@ -1,0 +1,22 @@
+.search-bar .form-control:focus {
+  box-shadow: none;
+  border-color: var(--accent-primary);
+}
+
+.search-bar .input-group-text {
+  transition: border-color 0.3s ease;
+}
+
+.search-bar .form-control:focus + .input-group-text {
+  border-color: var(--accent-primary);
+}
+
+.search-bar .btn {
+  transition: all 0.3s ease;
+}
+
+.search-bar .btn:hover {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: white;
+}
